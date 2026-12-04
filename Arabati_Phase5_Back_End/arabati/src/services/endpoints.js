@@ -1,0 +1,22 @@
+// Paths are relative to the Express /api router. Path parameters come from the action payload.
+export const endpoints = {
+  register: ["POST", "/auth/register"],
+  signIn: ["POST", "/auth/login"],
+  signOut: ["POST", "/auth/logout"],
+  requestReset: ["POST", "/auth/password-reset"],
+  resetPassword: ["POST", "/auth/password-reset/confirm"],
+  saveProfile: ["PATCH", "/me"],
+  changePassword: ["PATCH", "/me/password"],
+  requestBooking: ["POST", "/bookings"],
+  decideBooking: ["PATCH", "/bookings/:bookingId/decision"],
+  cancelBooking: ["PATCH", "/bookings/:bookingId/cancellation"],
+  completeBooking: ["PATCH", "/bookings/:bookingId/completion"],
+  review: ["POST", "/bookings/:bookingId/reviews"],
+  saveListing: ["PUT", "/vendor/listing"],
+  blockDate: ["POST", "/vendor/availability"],
+  report: ["POST", "/reports"],
+  verifyListing: ["PATCH", "/admin/listings/:cartId/verification"],
+  moderate: ["POST", "/admin/moderation"],
+  resolveReport: ["PATCH", "/admin/reports/:reportId"],
+  readNotifications: ["PATCH", "/notifications/read"],
+};
